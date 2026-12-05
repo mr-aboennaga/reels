@@ -15,7 +15,7 @@ English: This repository is for the motion and editing pipeline behind Mr. Aboue
 | `02-clips/` | المقاطع المولّدة | Generated motion clips |
 | `03-captions/` | النصوص والعناوين على الشاشة | Captions and on-screen text |
 | `04-exports/` | النسخ النهائية الجاهزة للنشر | Final exports ready to publish |
-| `tooling/` | سكربتات وإعدادات الخط (لم تُضف بعد) | Pipeline scriipts and settings (not added yet) |
+| `tooling/` | سكربتات وإعدادات الخط (لم تُضف بعد) | Pipeline scripts and settings (not added yet) |
 
 ## Status · الحالة
 
