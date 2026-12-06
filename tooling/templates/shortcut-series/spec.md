@@ -1,6 +1,6 @@
-# Shortcut-series template · v2 (tuned)
+# Shortcut-series template · FINAL (approved 6 Dec 2026)
 
-Locked template for the Excel keyboard-shortcut reels. Every reel in this series uses it.
+This is Mr. Abouelnaga's approved final version of the template: "احفظ بقى القالب ده النهائي، في كل حاجة". Every shortcut reel and every story in this series is built from exactly this - same intro, same close, same explanation style, same tooling.
 
 ## Frame
 - 1080 x 1920, 30 fps, H.264 CRF 20, yuv420p, AAC 192k.
@@ -17,12 +17,19 @@ Noto Kufi Arabic Bold for headings, Noto Sans Arabic Bold for body, DejaVu Sans 
 
 ## Structure — 7 cards
 1. **Hook** — label `اختصار كيبورد`, the shortcut as keycaps, one-line promise, a dim keyboard.
-2. **What it does** — heading, two bullet lines, keyboard with the keys lit.
+2. **What it does** — heading, ONE bullet line (never two: a second bullet crowds the block and collides with the first when it wraps), keyboard with the keys lit.
 3. **Press** — `اضغط`, keycaps that physically press, keyboard press, the instruction line.
 4. **Example** — `مثال`, the problem in red, the before capture with a `قبل` chip.
 5. **Result** — `النتيجة`, the payoff in green, the capture cross-wipes from before to after, a white flash, a green check badge pops. This is the beat that earns the save.
 6. **Try it** — `جرّبها`, one line of where to use it, keycaps, then the save pill `احفظ الفيديو` (bookmark icon) landing at 0.5s.
-7. **End card** — logo, name, tagline `المعلومة في جيبك`, orange underline sweep.
+7. **End card** — logo, name, tagline `المعلومة في جيبك`, orange underline sweep. The spoken close is the question the viewer answers; the save pill `احفظ الفيديو` has already landed on card 6.
+
+## Card copy rules (approved)
+- One bullet per card. Two bullets collide when either one wraps.
+- Write `لآخر` with the madda (U+0622), never `لأخر`.
+- Never claim a selection skips empty cells. A selection runs from the active cell to the last used cell and includes the blank cells inside it.
+- The on-screen copy says the same thing as the narration, word for word where it fits.
+- The brand intro plays complete before card 1: the hook word at the end of the intro is never trimmed.
 
 ## Timing
 - Timing comes from the narration, not from fixed card lengths: the spoken lines are split at the real pauses (RMS envelope, -40 dBFS, 0.18s minimum), and card N starts when line N starts.
