@@ -4,7 +4,7 @@ One line each, with what closes it. Newest at the top.
 
 | # | Task | Closes when |
 |---|---|---|
-| 1 | Commit the binary assets the renderer needs (`logo.png`, `intro.wav`, `captures/{sf10,pgdn,cshspace}/{before,after}.png`) into `tooling/assets/` | `python3 tooling/render.py --config tooling/templates/shortcut-series/r3.json` runs from a fresh clone with no local files |
+| 1 | ✅ Done (`d7543c6`) — the binary assets are committed in `tooling/assets/`: `logo.png`, `intro.wav`, `captures/{sf10,pgdn,cshspace}/{before,after}.png` | `python3 tooling/render.py --config tooling/templates/shortcut-series/r3.json` runs from a fresh clone with no local files |
 | 2 | Reel 4: next shortcut in the series, config + narration + captures | `tooling/templates/shortcut-series/r4.json` renders a 24-26s mp4 that passes review |
 | 3 | Caption bank: the approved caption shape plus the variations that worked, in `03-captions/` | `03-captions/shortcut-series.md` lists the shape and the last three captions used |
 | 4 | Performance log: reach, saves and shares per reel in one CSV | `04-exports/performance.csv` has every posted shortcut reel with its numbers, so template tuning is based on data |
@@ -12,3 +12,5 @@ One line each, with what closes it. Newest at the top.
 | 6 | Replace the placeholder READMEs in `01-source-photos/`, `02-clips/`, `03-captions/`, `04-exports/` with what actually goes in each | each folder says in one paragraph what belongs there and the naming rule |
 | 7 | Decide the folder rule for published reels: keep them in `excel-work-videos/` or move finished ones to `04-exports/` | one rule written in the root README and applied to the files already here |
 | 8 | Post the two approved shortcut reels that are still waiting (Ctrl+Shift+PageDown, Ctrl+Shift+Space) | both are live on the account and their URLs are recorded in `04-exports/` |
+
+**Commits:** text edits go through the GitHub web UI (the upload page replaces a file by name). Binary commits need a fresh fine-grained token from main — the token stored in the vault is write-only and cannot be read back for `git push`.
