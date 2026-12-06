@@ -29,7 +29,7 @@ Config paths are relative to this `tooling/` folder.
 
 ## Assets
 
-`assets/` is not committed yet (see `TASKS.md` #1). Drop in:
+`assets/` is committed, so a fresh clone renders with no local files:
 
 - `assets/logo.png` - the shield logo on a white background
 - `assets/intro.wav` - the brand intro line, ~4.9s, ending on «تعالى»
