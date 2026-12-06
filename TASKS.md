@@ -13,4 +13,4 @@ One line each, with what closes it. Newest at the top.
 | 7 | Decide the folder rule for published reels: keep them in `excel-work-videos/` or move finished ones to `04-exports/` | one rule written in the root README and applied to the files already here |
 | 8 | Post the two approved shortcut reels that are still waiting (Ctrl+Shift+PageDown, Ctrl+Shift+Space) | both are live on the account and their URLs are recorded in `04-exports/` |
 
-**Commits:** text edits go through the GitHub web UI (the upload page replaces a file by name). Binary commits need a fresh fine-grained token from main — the token stored in the vault is write-only and cannot be read back for `git push`.
+**Commits:** go through the GitHub web UI. The upload page prefixes filenames with a number (`1-before.png`); rename it in the editor's File name field and commit. Text files can be edited the same way. No personal access token is needed.
